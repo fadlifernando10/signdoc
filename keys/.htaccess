@@ -1,0 +1,3 @@
+# keys/.htaccess - DENY ALL ACCESS
+Order Allow,Deny
+Deny from all

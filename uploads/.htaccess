@@ -1,0 +1,3 @@
+# uploads/.htaccess / signatures/.htaccess
+Order Allow,Deny
+Deny from all
